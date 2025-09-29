@@ -1,0 +1,134 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.top-bar {
+  background: #2196f3;
+  color: white;
+  font-size: 14px;
+}
+
+.top-bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.top-bar .contact-info span {
+  margin-right: 20px;
+}
+
+.top-bar .contact-info a {
+  color: white;
+  text-decoration: none;
+}
+
+.social-icons a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+header {
+  background: white;
+  border-bottom: 1px solid #eee;
+  position: relative;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo h2 {
+  color: #2c3e50;
+  font-weight: bold;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+  color: #2196f3;
+}
+
+span svg {
+  margin-right: 8px;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.menu-toggle svg {
+  color: black;
+}
+
+@media (max-width: 767px) {
+  .top-bar {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+    z-index: 1000;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 220px;
+    background: white;
+    border-left: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+    z-index: 999;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 15px;
+  }
+
+  nav ul li {
+    text-align: left;
+  }
+
+  nav.nav-open {
+    display: block;
+  }
+}
+h2 span {
+  color: #ef5a2a;
+}

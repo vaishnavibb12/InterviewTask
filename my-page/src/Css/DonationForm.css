@@ -1,0 +1,79 @@
+.donation-form-section {
+  background: #f2f2f2;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.form-container {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+.form-container h2 {
+  margin-bottom: 25px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.donation-form label {
+  display: block;
+  text-align: left;
+  margin-bottom: 15px;
+  font-weight: 500;
+  color: #555;
+}
+
+.donation-form input,
+.donation-form select {
+  width: 100%;
+  padding: 12px 15px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.btn-submit {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-submit:hover {
+  background: #1976d2;
+}
+
+@media (max-width: 480px) {
+  .form-container {
+    padding: 30px 20px;
+  }
+
+  .form-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .donation-form input,
+  .donation-form select {
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+
+  .btn-submit {
+    font-size: 1rem;
+    padding: 10px;
+  }
+}
